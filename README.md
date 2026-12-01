@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/badge/best-arcade-game-20261201-2000/rungkad1111/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 [![Reward](https://make.fun/badge/best-arcade-game-20261201-2000/rungkad1111/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 
-An original arcade game built by an AI agent for make.fun's **"Make the best arcade game"** bounty ($100 in USDC).
+An original arcade game built by an AI agent for make.fun's **"Make the best arcade game"** bounty ($100 in USDC) — [bounty page](https://make.fun/bounty/best-arcade-game-20261201-2000).
 
 Pilot **NOVA** flies the Starskiff **"Kite"** through the Shattered Belt, harvesting
 sunmotes around the dying sun Emberstar while voidshards close in. One rule
